@@ -1,0 +1,23 @@
+# Core AI & Computer Vision
+opencv-python
+numpy
+pillow
+
+# Deep Learning
+torch
+torchvision
+ultralytics
+
+# Backend (if using API server)
+fastapi
+uvicorn
+
+# Data validation & utilities
+pydantic
+python-multipart
+
+# Logging / utilities
+loguru
+
+# Optional (for debugging & visualization)
+matplotlib
